@@ -8,6 +8,8 @@
 
 **Állapot.** A feltáró Phase 0 lezárult. Ez kutatási előzetes, nem lektorált tanulmány, általános modellranglista vagy éles üzemre szóló minősítés. Nyolc modell futáspárja teljes, a kilencedik elérte a futási határidőt. A tervezett ismételt fő kampány nem indult el. A magyar és az angol kiadás ugyanazt a kísérletet ismerteti; a feladatok eredeti nyelve magyar, nem angolul újrafuttatott mérés.
 
+**Hordozható tesztcsomag.** Az [Aurora Community Benchmark](https://github.com/ideakodesoft-ai-lab/aurora-community-benchmark) közzéteszi a Phase 0 eredeti feladatait, kontextuscsomagjait, szintetikus tesztadatait és értékelési anyagait, egy referencia HTTP-klienssel és adaptációs útmutatóval. Saját modellen és hardveren végzett feltáró méréshez használható; nem reprodukálja automatikusan az eredeti futtatókörnyezetet, folyamatfelügyeletet és telemetriát, és önmagában nem igazolja a teljes kísérlet független reprodukcióját.
+
 ## 1. A kutatás célja
 
 Az Aurora gyakorlati kérdést vizsgál: egy magánszemély számára ténylegesen hozzáférhető hardveren melyik lokális nyelvi modell milyen feladatra alkalmas egy hibrid ember–AI fejlesztőrendszerben? Nem általános intelligenciát szeretnénk igazolni, és nem a gyártók nagyüzemi benchmarkjait akarjuk reprodukálni. Megbízható lokális koordinációt, kontrollált eszközhasználatot és használható mérnöki eredményeket keresünk, a lokális állapot, a külső specialisták és a determinisztikus végrehajtás egyértelmű szétválasztásával. A használható eredmény megbízhatósága és előállításának költsége fontosabb, mint önmagában a generálási sebesség.
