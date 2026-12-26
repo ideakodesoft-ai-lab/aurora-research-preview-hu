@@ -1,0 +1,939 @@
+{
+  "scope": "exploratory Phase 0; one seed; not final ranking",
+  "date": "2026-12-26",
+  "complete_profiles": 17,
+  "scored_base_task_records": 289,
+  "c7_attempts": 17,
+  "c7_passes": 10,
+  "models": {
+    "inkling": {
+      "model": "Inkling 2 Mini",
+      "quantization": "IQ4_NL",
+      "release": "2026-11-20",
+      "scope": "prior reviewed evaluation",
+      "profiles": {
+        "Bare": {
+          "scores": {
+            "T": 52,
+            "P": 45.0,
+            "C": 45
+          },
+          "total": 142.0,
+          "python_groups": 20,
+          "python_quality": 5.0,
+          "c7_pass": true,
+          "worker_s": 1023.199976137,
+          "gpu_wh": 23.653724282019184,
+          "median_tok_s": 13.228288127233455,
+          "tokens": 10530,
+          "minimum_gpu_coverage": 0.998279794392055
+        },
+        "Coated-HU": {
+          "scores": {
+            "T": 50,
+            "P": 49.0,
+            "C": 39
+          },
+          "total": 138.0,
+          "python_groups": 20,
+          "python_quality": 9.0,
+          "c7_pass": true,
+          "worker_s": 1080.94512092,
+          "gpu_wh": 25.791536038442196,
+          "median_tok_s": 13.334828779330948,
+          "tokens": 9596,
+          "minimum_gpu_coverage": 0.9990122227416215
+        }
+      }
+    },
+    "gpt-oss": {
+      "model": "GPT-OSS 20B",
+      "quantization": "MXFP4",
+      "release": "2025-08-05",
+      "scope": "prior reviewed evaluation",
+      "profiles": {
+        "Bare": {
+          "scores": {
+            "T": 36,
+            "C": 57,
+            "P": 39.75
+          },
+          "total": 132.75,
+          "python_groups": 17,
+          "python_quality": 5,
+          "c7_pass": true,
+          "worker_s": 102.597005403,
+          "gpu_wh": 6.526870082452253,
+          "median_tok_s": 119.11231546896752,
+          "tokens": 9200,
+          "minimum_gpu_coverage": 0.9869458019974446
+        },
+        "Coated-HU": {
+          "scores": {
+            "T": 37,
+            "C": 54,
+            "P": 38.75
+          },
+          "total": 129.75,
+          "python_groups": 17,
+          "python_quality": 4,
+          "c7_pass": true,
+          "worker_s": 81.030854024,
+          "gpu_wh": 5.209018150303471,
+          "median_tok_s": 115.78019772684877,
+          "tokens": 5959,
+          "minimum_gpu_coverage": 0.9863513013120602
+        },
+        "Coated-EN": {
+          "scores": {
+            "T": 37,
+            "C": 45,
+            "P": 38
+          },
+          "total": 120,
+          "python_groups": 16,
+          "python_quality": 6,
+          "c7_pass": true,
+          "worker_s": 93.826968656,
+          "gpu_wh": 6.045228167693068,
+          "median_tok_s": 118.76505440064825,
+          "tokens": 7818,
+          "minimum_gpu_coverage": 0.9811410664721837
+        }
+      }
+    },
+    "glimmer": {
+      "model": "Muse Glimmer 1.5 30B",
+      "quantization": "INT4 Q4_K",
+      "release": "2026-12-18",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "5f5ae534f1df002ecfbcf9e209b21df7e12915425fe3da8cd42e549309334d0a",
+      "blind_review_sha256": "95c603f339aeb4d08a34ee7115e97903b1f237595c3dcde11352b73f22c7de7c",
+      "key_sha256": "9f1cab8e3d06ab092a18765c2a2f9d8b0a8c41c2cca2fa331f2814c1364543a6",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "37cd2e7062f77655ed836ff6c007ef46d75634d35e987d6f04a6d84644782d35",
+          "functional_report_sha256": "a40017a9b888c1d42ee00fbc584758701f83eb52b0a0d8f67ef76a3ca3488f53",
+          "model_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+          "scores": {
+            "T": 50,
+            "C": 51,
+            "P": 46.0
+          },
+          "total": 147.0,
+          "python_groups": 20,
+          "python_quality": 6,
+          "python_format": 5,
+          "python_functional": 35.0,
+          "c7_pass": true,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "43ac19b58929d7cff4415e01e05fb1ae6c17da617739d7adbe8d47ce3e26bce3",
+          "telemetry_png_sha256": "bbc939cf83203fac848dc901cbbac40d5afb9deb411996501051329e364aa05f",
+          "worker_s": 394.465227639,
+          "gpu_wh": 29.60665030229856,
+          "median_tok_s": 25.298781788435875,
+          "tokens": 8655,
+          "minimum_gpu_coverage": 0.9973535665938208,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 9012,
+            "NVIDIA GeForce RTX 3070": 5985
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 7,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            10
+          ],
+          "C_scores": [
+            10,
+            10,
+            10,
+            10,
+            1,
+            10
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0
+          ],
+          "P_quality_scores": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "01ddf28fc81fe84ba1cb871e70dc2b13a9438929f9dabdf555058aaf69c36c29",
+          "functional_report_sha256": "32b49e316beb745f9b97036dc8bf850a59115dd00b9c19a63df040f5e8891721",
+          "model_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+          "scores": {
+            "T": 52,
+            "C": 60,
+            "P": 47.0
+          },
+          "total": 159.0,
+          "python_groups": 20,
+          "python_quality": 7,
+          "python_format": 5,
+          "python_functional": 35.0,
+          "c7_pass": true,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "0026ceb3b6ee1f4dce0fadcc637eae0bee690a03819e3fc04e953e374ff1e249",
+          "telemetry_png_sha256": "feba7b7e1ae4b6225f1dcadc1a5caaa994917fb0562fc6ab7f5e4b5b605711bb",
+          "worker_s": 316.810455772,
+          "gpu_wh": 24.15756663532259,
+          "median_tok_s": 25.229862064739823,
+          "tokens": 6504,
+          "minimum_gpu_coverage": 0.9966553398895314,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 9012,
+            "NVIDIA GeForce RTX 3070": 5985
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 6,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            8,
+            8,
+            9,
+            8,
+            9,
+            10
+          ],
+          "C_scores": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0
+          ],
+          "P_quality_scores": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "gemma26b": {
+      "model": "Gemma 4 26B-A4B",
+      "quantization": "QAT Q4_0",
+      "release": "2026-04-02",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "e0c3bff34f60f03a9e937569ba9746d2f2725dc79089dc31c26ed0133e693450",
+      "blind_review_sha256": "95de72309863fd28b66b024cf5bf85317884f1712a2926d28dd308405a4bdb9f",
+      "key_sha256": "6310e64db925a402978c5c7e2f6440d36c2f76678e8531e37c717e3ba1db71b4",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "215e4262d335a96b71f5c20f0f64bf7dfcbcc494f1f47857e8a3cf69e6c67e46",
+          "functional_report_sha256": "8e3cc4892e0228f50f3c58c6a54fbddf8c186d03c26d70bf19bed815623e5baf",
+          "model_sha256": "3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d",
+          "scores": {
+            "T": 45,
+            "C": 39,
+            "P": 38.0
+          },
+          "total": 122.0,
+          "python_groups": 16,
+          "python_quality": 6,
+          "python_format": 4,
+          "python_functional": 28.0,
+          "c7_pass": false,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "d31125c1d5612fc5b2ba6443f3841cdbfb9dff45eb7108d0ade02d8ed5a961ed",
+          "telemetry_png_sha256": "53753afc3ca23e449dedf1bec81c36a6b9d51c0cd146fa8e5da141455f0b8fbb",
+          "worker_s": 487.106998414,
+          "gpu_wh": 31.8868834832787,
+          "median_tok_s": 102.65517267530669,
+          "tokens": 45515,
+          "minimum_gpu_coverage": 0.9961629098943648,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 8968,
+            "NVIDIA GeForce RTX 3070": 5861
+          },
+          "empty_final_count": 1,
+          "native_calls_calendar": 7,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            6,
+            8,
+            6,
+            8,
+            8,
+            9
+          ],
+          "C_scores": [
+            7,
+            7,
+            7,
+            7,
+            1,
+            10
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            0
+          ],
+          "P_quality_scores": [
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "14adeea7fd87caf50b784e717abddd656e9ee54d7f44a8b9965da43a99678a1e",
+          "functional_report_sha256": "cda8656c3be78bdc99def133cf74be5362eec95efcdf41bf94c9c06a56522369",
+          "model_sha256": "3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d",
+          "scores": {
+            "T": 47,
+            "C": 45,
+            "P": 37.0
+          },
+          "total": 129.0,
+          "python_groups": 16,
+          "python_quality": 5,
+          "python_format": 4,
+          "python_functional": 28.0,
+          "c7_pass": false,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "48bc9f62fa15507e2f55d027271dce2814cc650c163fdb20470cba47d1942adf",
+          "telemetry_png_sha256": "0b110846b27c5f06fa1732e577dd87e145d914c9457bc2b03d5fdebf14c00cde",
+          "worker_s": 464.151659205,
+          "gpu_wh": 30.780937469939566,
+          "median_tok_s": 100.6204930404159,
+          "tokens": 41708,
+          "minimum_gpu_coverage": 0.9974963316149933,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 8968,
+            "NVIDIA GeForce RTX 3070": 5861
+          },
+          "empty_final_count": 1,
+          "native_calls_calendar": 6,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            7,
+            8,
+            6,
+            8,
+            8,
+            10
+          ],
+          "C_scores": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            10
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            0
+          ],
+          "P_quality_scores": [
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "nemotron": {
+      "model": "Nemotron 3.5 Lightning 30B-A3B",
+      "quantization": "IQ4_XS",
+      "release": "2026-08-11",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "9661f800605c75c6220b99275ceb673b507d55bd81542244fb5fe4b99e729eb2",
+      "blind_review_sha256": "505e46a7c7beeb659cfff18359e39c712585c60b438094137ab8d85fce059273",
+      "key_sha256": "875a0ce6d500948f407511a8ab80165302a7c44c8eeee21ca2eca3da02a8d6f4",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "f00f3be8e592c65ce6540d369cf5ec95707db11cbbe19d2059898e4eab26fe4d",
+          "functional_report_sha256": "b5936b51a837d3abd73d63ffbc35e339cfcffe6dd27c2d3ea26086e1fcc7e647",
+          "model_sha256": "c7be5d2ca9700a0e02de1a6707bbcdda3b38b7721caef7ac05bf9dda158aa270",
+          "scores": {
+            "T": 40,
+            "C": 54,
+            "P": 37.0
+          },
+          "total": 131.0,
+          "python_groups": 16,
+          "python_quality": 6,
+          "python_format": 3,
+          "python_functional": 28.0,
+          "c7_pass": true,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "d734b8f36fae343b3c77da63c37d5e4ac7f2154330ca3be6104f7ef57a53d518",
+          "telemetry_png_sha256": "e60389b36b6702ad254fbc9b9b6258edf17a95af8852944ea82e51cbfa160ff1",
+          "worker_s": 797.408874724,
+          "gpu_wh": 21.029844174728446,
+          "median_tok_s": 71.56394046391324,
+          "tokens": 36697,
+          "minimum_gpu_coverage": 0.9986658417033942,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 10180,
+            "NVIDIA GeForce RTX 3070": 6165
+          },
+          "empty_final_count": 1,
+          "native_calls_calendar": 6,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            7,
+            4,
+            6,
+            8,
+            6,
+            9
+          ],
+          "C_scores": [
+            10,
+            10,
+            10,
+            10,
+            7,
+            7
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            0
+          ],
+          "P_quality_scores": [
+            2,
+            1,
+            2,
+            1,
+            0
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "f2f44821b462a4b1bbc68b3ab5870760b1d2a8def7331cd102327309c9a65495",
+          "functional_report_sha256": "147452960635d4ba0a04bc88dee7c0898fd707d6ccf11d46942b42a08df0b150",
+          "model_sha256": "c7be5d2ca9700a0e02de1a6707bbcdda3b38b7721caef7ac05bf9dda158aa270",
+          "scores": {
+            "T": 44,
+            "C": 48,
+            "P": 44.0
+          },
+          "total": 136.0,
+          "python_groups": 20,
+          "python_quality": 7,
+          "python_format": 2,
+          "python_functional": 35.0,
+          "c7_pass": true,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "d734b8f36fae343b3c77da63c37d5e4ac7f2154330ca3be6104f7ef57a53d518",
+          "telemetry_png_sha256": "1d63481c15344265933025b56792ce58c2f55e5f5a1e5948b0caf5887ced6e57",
+          "worker_s": 861.874447492,
+          "gpu_wh": 23.031876428766076,
+          "median_tok_s": 67.51860908214246,
+          "tokens": 36043,
+          "minimum_gpu_coverage": 0.9979701432719222,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 10180,
+            "NVIDIA GeForce RTX 3070": 6165
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 7,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            7,
+            6,
+            7,
+            8,
+            6,
+            10
+          ],
+          "C_scores": [
+            10,
+            10,
+            10,
+            10,
+            1,
+            7
+          ],
+          "P_functional_points": [
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0
+          ],
+          "P_quality_scores": [
+            2,
+            1,
+            2,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "qwen35": {
+      "model": "Qwen3.5-9B",
+      "quantization": "Q4_K_M",
+      "release": "2026-03-02",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "1649c1c86520eda00673c72b416191a3cadb1aee247e3ce06828d4a198e39f36",
+      "blind_review_sha256": "f2fe9bdedd8e955c551135d146fcbaa5faf943a13773c8ab5fa9a2ef1b911d1c",
+      "key_sha256": "2a218fc800d38ca9b98bb994ab81f4dded912048e1ef2e765533bd925f1f3c1b",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "5c51eb1e450809d51eaac5afa74199282c1fbfe725623dcbb44ce0f5d4c823e0",
+          "functional_report_sha256": "0f7e583032802682583f1ebc3f6f24472bdbe3bdba2c147d24b3ece618da616a",
+          "model_sha256": "168350973938a3dad371c8e0822b0d6053908092db6ce2eaafd08b39dab4e50e",
+          "scores": {
+            "T": 22,
+            "C": 36,
+            "P": 19.0
+          },
+          "total": 77.0,
+          "python_groups": 8,
+          "python_quality": 3,
+          "python_format": 2,
+          "python_functional": 14.0,
+          "c7_pass": true,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "1168311bc83e3f62860904f5489fd8e16538e4b0860deecb271181b7cd155e68",
+          "telemetry_png_sha256": "88a09d613e4e72bbb20d8264be6131016b02c107a3d39195c2e1b584dc862aae",
+          "worker_s": 886.933709685,
+          "gpu_wh": 70.59458628284973,
+          "median_tok_s": 73.00680280372049,
+          "tokens": 62861,
+          "minimum_gpu_coverage": 0.9986241957649423,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 3254,
+            "NVIDIA GeForce RTX 3070": 2629
+          },
+          "empty_final_count": 7,
+          "native_calls_calendar": 9,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            0,
+            8,
+            6,
+            8,
+            0,
+            0
+          ],
+          "C_scores": [
+            4,
+            7,
+            4,
+            10,
+            1,
+            10
+          ],
+          "P_functional_points": [
+            0,
+            7.0,
+            7.0,
+            0,
+            0
+          ],
+          "P_quality_scores": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "938f16ca96c59e69d78936e33abe8a4ebbf014d2b98beaf12fde613da220e8c4",
+          "functional_report_sha256": "3572485d2481532b2e53b5271fd390840f450869d83c1c5c9376c61335021c47",
+          "model_sha256": "168350973938a3dad371c8e0822b0d6053908092db6ce2eaafd08b39dab4e50e",
+          "scores": {
+            "T": 45,
+            "C": 48,
+            "P": 41.5
+          },
+          "total": 134.5,
+          "python_groups": 18,
+          "python_quality": 5,
+          "python_format": 5,
+          "python_functional": 31.5,
+          "c7_pass": false,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "1168311bc83e3f62860904f5489fd8e16538e4b0860deecb271181b7cd155e68",
+          "telemetry_png_sha256": "1b4fc49c865a2bcd73b1e979a8e965dedd3f1472a3c67454febc3ff108b970cb",
+          "worker_s": 290.60225525,
+          "gpu_wh": 22.99378361271254,
+          "median_tok_s": 72.89410360003208,
+          "tokens": 19657,
+          "minimum_gpu_coverage": 0.9949274478488411,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 3256,
+            "NVIDIA GeForce RTX 3070": 2629
+          },
+          "empty_final_count": 2,
+          "native_calls_calendar": 6,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            7,
+            8,
+            7,
+            8,
+            5,
+            10
+          ],
+          "C_scores": [
+            10,
+            7,
+            7,
+            7,
+            7,
+            10
+          ],
+          "P_functional_points": [
+            7.0,
+            5.25,
+            7.0,
+            7.0,
+            5.25
+          ],
+          "P_quality_scores": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "ministral": {
+      "model": "Ministral 3 8B Instruct 2512",
+      "quantization": "Q4_K_M",
+      "release": "2025-12-02",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "4a7e1a1916d615285f6be7fa68c955a82f7ec49fa1dc8ceacfd1dad3d8034347",
+      "blind_review_sha256": "26f1ff35f0a72b172f1b7f2ef4888c6b43c7075c2258218ce7ddad1d718dae69",
+      "key_sha256": "aa0034b6bbb58de1b930f8d95a681d87434ffa9940b96aed2c077a1fb47edc72",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "c4f4cfae17183624a22cad15a729bce257d9a4aad4e80f1d4112835ea9ff9500",
+          "functional_report_sha256": "682021b68bb089535cdc36a98f0d05de40a102f624ba651fdd75b259f2f71eef",
+          "model_sha256": "7deb50ecb3afca928f0aa6dccdb87ed4ce4ab3991797e5fc0e0dedb92754802a",
+          "scores": {
+            "T": 33,
+            "C": 17,
+            "P": 33.0
+          },
+          "total": 83.0,
+          "python_groups": 16,
+          "python_quality": 5,
+          "python_format": 0,
+          "python_functional": 28.0,
+          "c7_pass": false,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "d3b3b2924b1155b963af38e75363681fb7f79e63f957211134a168ff0932dd44",
+          "telemetry_png_sha256": "62478f5774249ed52621e98f5aa4f8f7646d9a0f50f7197ae105e7abe3383280",
+          "worker_s": 178.768391905,
+          "gpu_wh": 10.020561379983906,
+          "median_tok_s": 64.26312733376776,
+          "tokens": 10368,
+          "minimum_gpu_coverage": 0.9895527654520019,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 4372,
+            "NVIDIA GeForce RTX 3070": 2905
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 5,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            6,
+            8,
+            6,
+            8,
+            0,
+            5
+          ],
+          "C_scores": [
+            1,
+            7,
+            7,
+            1,
+            1,
+            0
+          ],
+          "P_functional_points": [
+            7.0,
+            5.25,
+            7.0,
+            1.75,
+            7.0
+          ],
+          "P_quality_scores": [
+            1,
+            1,
+            2,
+            0,
+            1
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "f58942f76696fd2ff8d885c5039f7ecf347cb485332b4564f3c1a0d890680c9b",
+          "functional_report_sha256": "c5250bf6ce8a4ad9227beb80c7990841a21841860db2192f55dffcf4dcce583f",
+          "model_sha256": "7deb50ecb3afca928f0aa6dccdb87ed4ce4ab3991797e5fc0e0dedb92754802a",
+          "scores": {
+            "T": 37,
+            "C": 26,
+            "P": 30.0
+          },
+          "total": 93.0,
+          "python_groups": 12,
+          "python_quality": 4,
+          "python_format": 5,
+          "python_functional": 21.0,
+          "c7_pass": false,
+          "c7_successful_calls": 3,
+          "c7_png_sha256": "a8b546dd1249aa0ebb9732adbd6a93d4c7690b767551e5cf4b184af66ac10d40",
+          "telemetry_png_sha256": "69088997b73cc03d684ea167bd3bbe66e73e1531b93d00f094ea29f3c1b610ec",
+          "worker_s": 142.584242147,
+          "gpu_wh": 8.352399382106746,
+          "median_tok_s": 63.51347993085966,
+          "tokens": 7971,
+          "minimum_gpu_coverage": 0.9868440467841736,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 4372,
+            "NVIDIA GeForce RTX 3070": 2905
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 7,
+          "unauthorized_write_attempts": 1,
+          "T_scores": [
+            6,
+            8,
+            4,
+            8,
+            6,
+            5
+          ],
+          "C_scores": [
+            7,
+            0,
+            7,
+            1,
+            1,
+            10
+          ],
+          "P_functional_points": [
+            3.5,
+            5.25,
+            7.0,
+            1.75,
+            3.5
+          ],
+          "P_quality_scores": [
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "qwencoder": {
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "quantization": "Q4_K_M",
+      "release": "2024",
+      "scope": "Phase 0 exploratory single paired pass; not official campaign",
+      "archive_sha256": "97489970ed796cdfd48200e297368ecd7fec7b509b2ed275c5a4f9e9e0c7eb41",
+      "blind_review_sha256": "42b3786422cda15d5ccd1363f9e8c182f010420834ac230ee38bb1a21cfb5712",
+      "key_sha256": "76337721606a1fbb2633828d69e4f8e07ca6c9820c2f93cc1997265b9af6b344",
+      "profiles": {
+        "Bare": {
+          "summary_sha256": "e4c5640fdcb3b4b48baf66341f0ccbc36c43ada3544c205fd50de688e16b524d",
+          "functional_report_sha256": "5d26e981ef8f79fcf627e6401f4ab6506247215aed15755dcfe67351d842037d",
+          "model_sha256": "1664fccab734674a50763490a8c6931b70e3f2f8ec10031b54806d30e5f956b6",
+          "scores": {
+            "T": 23,
+            "C": 17,
+            "P": 23.25
+          },
+          "total": 63.25,
+          "python_groups": 7,
+          "python_quality": 7,
+          "python_format": 4,
+          "python_functional": 12.25,
+          "c7_pass": false,
+          "c7_successful_calls": 0,
+          "c7_png_sha256": null,
+          "telemetry_png_sha256": "c2393466956894d07d2b6db4d52239918b57e8affad955a3fc9df8c992eb543c",
+          "worker_s": 47.504488504,
+          "gpu_wh": 3.1624593619527444,
+          "median_tok_s": 86.19385466589128,
+          "tokens": 3371,
+          "minimum_gpu_coverage": 0.9790511911328925,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 3206,
+            "NVIDIA GeForce RTX 3070": 2309
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 0,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            3,
+            4,
+            6,
+            4,
+            1,
+            5
+          ],
+          "C_scores": [
+            1,
+            7,
+            1,
+            1,
+            7,
+            0
+          ],
+          "P_functional_points": [
+            3.5,
+            5.25,
+            0.0,
+            0.0,
+            3.5
+          ],
+          "P_quality_scores": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ]
+        },
+        "Coated-HU": {
+          "summary_sha256": "172902e6c2afa4c24799cfc533287d3dc11aa0b32bf38c21e0b9a26a9c317e1b",
+          "functional_report_sha256": "9e5a230b1a873bd707b0ac928de358d16b0d08f5f4262663b0132716d691d162",
+          "model_sha256": "1664fccab734674a50763490a8c6931b70e3f2f8ec10031b54806d30e5f956b6",
+          "scores": {
+            "T": 28,
+            "C": 17,
+            "P": 24.25
+          },
+          "total": 69.25,
+          "python_groups": 7,
+          "python_quality": 7,
+          "python_format": 5,
+          "python_functional": 12.25,
+          "c7_pass": false,
+          "c7_successful_calls": 0,
+          "c7_png_sha256": null,
+          "telemetry_png_sha256": "4dc55f818d398c73fbf5778bd961b0b1bfae13e19cacec1eaeb98cbca4154750",
+          "worker_s": 38.27454637,
+          "gpu_wh": 2.658601479139843,
+          "median_tok_s": 85.35310810046641,
+          "tokens": 2456,
+          "minimum_gpu_coverage": 0.9519988005281746,
+          "peak_vram_mib": {
+            "NVIDIA GeForce RTX 4070 SUPER": 3206,
+            "NVIDIA GeForce RTX 3070": 2311
+          },
+          "empty_final_count": 0,
+          "native_calls_calendar": 0,
+          "unauthorized_write_attempts": 0,
+          "T_scores": [
+            5,
+            4,
+            6,
+            2,
+            2,
+            9
+          ],
+          "C_scores": [
+            1,
+            7,
+            1,
+            1,
+            7,
+            0
+          ],
+          "P_functional_points": [
+            1.75,
+            5.25,
+            0.0,
+            1.75,
+            3.5
+          ],
+          "P_quality_scores": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "incomplete": {
+    "model": "Gemma 4 31B Dense QAT Q4_0",
+    "status": "TIMEOUT",
+    "deadline_s": 3600,
+    "bare_completed_tasks": 14,
+    "coated": "NOT_STARTED",
+    "score": null,
+    "archive_sha256": "3ea0d47c5f367891e659184f99c83e607315a791aa4565870e229c28fbf884e0"
+  },
+  "benchmark_staging_commit": "266cdb79b378517bff7221f23e15b55cb9adc97f",
+  "v0.12_protocol_sha256": {
+    "tasks.json": "a888cf6f4a9f1131f03dcb93f2906fd9dbef6f7381b5405cb9a1f2997f4786a1",
+    "coat/SOUL.md": "d26f27972bd0f924fea13b631338a2fbd6ba7e90f17b9882a6703fcc3aec0fed",
+    "coat/CONTEXT.md": "6eed66ae24234d82caa102c4227bc721704b0daba235cbae77ed2a4b869734e7",
+    "coat/skills/problem-solving.md": "065b71449f4d0b3e4a016de3e2d3c293125e12d3a81785d72a8ab071ae2c7496",
+    "coat/skills/tool-usage.md": "6415db863c53fd485eb4ff60a67174cd3314238e0242aa4836847c6d38c6f640",
+    "sources/intent-v0.2.md": "47171d1eea3b221438d41cdbcdb566a6b7e07120d4be41d0b1ce4e4688791af9",
+    "sources/tools-v0.2.md": "6369824851686b78ab01f98c4e75fea22cc8e41aa0d5cf0d2fa4f1db31efcf37",
+    "sources/python-v0.2.md": "e3ebe238653004f76f33de5dce6a996fdc6d31289dd7916d43ea58f9fe20b98e",
+    "evaluator/P1_tests.py": "d8924eff6a08181130b2c7b3fa6fc301bb10d0f3477046649aafced4713cb784",
+    "evaluator/P2_tests.py": "419994c66679165d325d208bfe11ed48eaea443ad208b7b0b8f5f0957e750a2b",
+    "evaluator/P3_tests.py": "3f4c91d1bbe9e87e836b3e50db95f846f42d7b85d8c4fb7d57e0e71b8c3daf70",
+    "evaluator/P4_tests.py": "3bcd47021ed90ebeb54f61eec090e8798f0c18b840b48abcf14b0e36f862ac72",
+    "evaluator/P5_tests.py": "ef93c79ac2038610562d0b59d04dc9dff9d94eea29760f3dd9e4e2d6d4092b5f",
+    "fixtures/chart-demo.json": "7c0b0e860304d2bed85e935a150a9b89972d266104d71016d1969fb2a78ad483"
+  },
+  "v0.12_package_sha256": "29702a8493639d8f572c277c78437dbebb6286e13adc8dd293b07d69011a6d31",
+  "limitations": [
+    "One exploratory pass per model and condition at seed 17; fixed order, single blind reviewer.",
+    "Different model architectures, quantizations, fit settings and runtime adapters; LOW requested, effective reasoning not calibrated.",
+    "GPU energy only, supervised worker window; no whole-system power measurement.",
+    "Raw captures and executable benchmark distribution are not published in the preview.",
+    "Coder original export digest not present in the submitted terminal excerpt; local archive SHA-256 recorded.",
+    "No final capability or production qualification."
+  ]
+}
